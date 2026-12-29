@@ -1,0 +1,11 @@
+# Identifiants : ne jamais les mettre dans le dépôt
+*.cnf
+.env
+
+# Fichiers temporaires
+~$*
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
